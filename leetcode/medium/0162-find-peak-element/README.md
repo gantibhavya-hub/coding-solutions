@@ -43,9 +43,9 @@ Explanation: Your function can return either index number 1 where the peak eleme
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 8 MB  
-**Submitted:** 2026-11-28T16:31:40.837Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 12.6 MB (beats 84.94%)  
+**Submitted:** 2026-11-28T16:31:47.472Z  
 
 ```cpp
 class Solution {

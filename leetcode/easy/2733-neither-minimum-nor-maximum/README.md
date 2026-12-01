@@ -50,9 +50,9 @@ Explanation: Since 2 is neither the maximum nor the minimum value in nums, it is
 ## Solution
 
 **Language:** C++  
-**Runtime:** 10 ms (beats 36.58%)  
-**Memory:** 96.9 MB (beats 88.72%)  
-**Submitted:** 2026-12-01T11:43:35.056Z  
+**Runtime:** 7 ms (beats 62.42%)  
+**Memory:** 97.2 MB (beats 15.10%)  
+**Submitted:** 2026-12-01T11:44:47.844Z  
 
 ```cpp
 class Solution {
@@ -67,7 +67,7 @@ public:
         int ans=-1;
         for(int i=0;i<nums.size();i++)
         {
-            if(nums[i]>mini && nums[i]<maxi)
+            if(nums[i]!=mini && nums[i]!=maxi)
             {
                 ans=nums[i];
             }

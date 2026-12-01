@@ -10,7 +10,7 @@ public:
         int ans=-1;
         for(int i=0;i<nums.size();i++)
         {
-            if(nums[i]>mini && nums[i]<maxi)
+            if(nums[i]!=mini && nums[i]!=maxi)
             {
                 ans=nums[i];
             }

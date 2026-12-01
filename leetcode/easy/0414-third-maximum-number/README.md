@@ -62,9 +62,9 @@ The third distinct maximum is 1.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 8.1 MB  
-**Submitted:** 2026-12-01T11:22:25.389Z  
+**Runtime:** 5 ms (beats 15.87%)  
+**Memory:** 14.8 MB (beats 7.20%)  
+**Submitted:** 2026-12-01T11:22:31.270Z  
 
 ```cpp
 class Solution {

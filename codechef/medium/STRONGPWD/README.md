@@ -65,7 +65,7 @@ xxxxyyzzzz
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:34:54.003Z  
+**Submitted:** 2026-12-02T15:35:12.392Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -79,12 +79,8 @@ int main() {
 	{
 	    int n;
 	    cin>>n;
-	    string s;
-	    cin>>s;
-	    for(int i=0;i<n;i++)
-	    {
-	        cin>>a[i];
-	    }
+	    string a;
+	    cin>>a;
 	    int count=1,ans=0;
 	    for(int i=1;i<n;i++)
 	    {

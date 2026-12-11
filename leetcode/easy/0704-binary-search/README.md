@@ -10,6 +10,8 @@ You must write an algorithm with `O(log n)` runtime complexity.
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -39,35 +41,46 @@ Explanation: 2 does not exist in nums so return -1
 
 ## Solution
 
-**Language:** C  
+**Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 10.2 MB (beats 8.31%)  
-**Submitted:** 2026-10-08T17:23:00.841Z  
+**Memory:** 31.2 MB (beats 80.50%)  
+**Submitted:** 2026-12-11T06:01:22.934Z  
 
-```c
-#include<stdio.h>
-int search(int* nums, int numsSize, int target) {
-    int low=0,high=numsSize-1,mid=0,found=0;
-    while(low<=high)
-    {
-        mid=low+(high-low)/2;
-        if(nums[mid]==target)
+```cpp
+class Solution {
+public:
+    int search(vector<int>& nums, int target) {
+        int found=0;
+        int n=nums.size();
+        int low=0,high=n-1,index=0;
+        while(low<=high)
         {
-            found=1;
-            break;
+            int mid=(low+high)>>1;
+            if(nums[mid]==target)
+            {
+                found=1;
+                index=mid;
+                break;
+            }
+            else if(nums[mid]<target)
+            {
+                low=mid+1;
+            }
+            else
+            {
+                high=mid-1;
+            }
         }
-        if(nums[mid]<target)
+        if(found==1)
         {
-            low=mid+1;
+            return index;
         }
         else
         {
-            high=mid-1;
+            return -1;
         }
     }
-    if(found==1) return mid;
-    else return -1;
-}
+};
 ```
 
 ---
